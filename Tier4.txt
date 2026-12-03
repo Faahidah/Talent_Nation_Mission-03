@@ -1,0 +1,6 @@
+Victor: Text (string) — represented via character encoding (such as ASCII or UTF-8) mapped to numeric codes and binary (1s and 0s).
+30: Whole number (integer) — represented in binary integer format for arithmetic and comparisons.
+150000.50: Decimal number — represented in a fractional/decimal binary format so decimal values are preserved.
+Yes: True/false state (boolean) — represented as a binary state (1 or 0) for true/false conditions.
+If 150000.50 Is Misinterpreted
+If stored or read as a different value, valid transactions could be wrongly declined (if understated), unauthorized withdrawals or overdrafts could occur (if overstated), or calculations could fail due to wrong data interpretation.

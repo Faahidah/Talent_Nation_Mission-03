@@ -1,0 +1,27 @@
+ATM Withdrawal Algorithm
+Read the card: Identify the card so the system knows which account and rules apply.
+
+Check card status: Make sure the card is readable, unexpired, active, and accepted by the ATM.
+
+Ask for and check the PIN: Confirm the user knows the PIN for that card so unauthorized users are blocked.
+
+Choose withdrawal: Tell the system the user wants cash rather than a balance check or deposit.
+
+Enter and check the amount: Ensure the amount is positive, fits bill denominations, and stays within withdrawal limits.
+
+Check balance and ATM cash: Confirm the account has enough funds and the ATM physically holds enough cash.
+
+Update account and dispense cash: Deduct/hold the funds and release the bills so records and physical cash match.
+
+Return card and finish session: Eject the card, offer a receipt, and clear session data for the next user.
+
+Handling Failures
+Card unreadable: Stop early, show a retry/try-another-ATM message, return the card if held, and reset.
+
+Wrong PIN: Count the failed try and let the user retry; lock/retain/eject the card per policy after max attempts.
+
+Amount exceeds balance: Do not deduct money; inform the user and let them enter a lower amount or cancel.
+
+ATM low on cash: Leave the account untouched, explain the cash shortage, and offer a smaller amount or exit.
+
+Incomplete transaction (network drop, jam, or error): Cancel/roll back any pending deduction if no cash came out; if payout state is unclear, log it for reconciliation, return the card, and notify the user.

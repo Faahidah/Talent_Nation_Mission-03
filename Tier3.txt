@@ -1,0 +1,11 @@
+Calculator Operations (INPUT → PROCESS → OUTPUT)
+Addition: Input 20, 5 → Process 20 + 5 → Output 25
+
+Subtraction: Input 20, 5 → Process 20 - 5 → Output 15
+
+Multiplication: Input 20, 5 → Process 20 × 5 → Output 100
+
+Division: Input 20, 5 → Process 20 ÷ 5 → Output 4
+
+Reasoning Challenge: Division by Zero (20 ÷ 0)
+Division by zero is undefined in standard arithmetic and causes a runtime crash or error if unchecked. A well-designed program validates the divisor before dividing: if number_2 == 0, it skips the division, displays a clear message explaining that division by zero is not allowed, and safely prompts for a new input or returns to the menu without crashing.

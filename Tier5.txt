@@ -1,0 +1,40 @@
+Chain Completion
+Customer
+↓
+Application / Program
+↓
+Instructions
+↓
+Data Processing
+↓
+Stored Data
+↓
+Result
+
+System Answers
+How the concepts connect: The application/program contains the instructions that guide the computer to take input data, perform data processing to compute new values and check rules, save stored data so records persist, and produce a result/output for the customer.
+
+What the computer is doing: Executing the instructions step by step, performing arithmetic and conditional checks, reading and writing memory/storage, and sending output back to the screen.
+
+What the program is doing: Defining the logic and sequence of operations that govern how customer input is validated, priced, recorded, and confirmed.
+
+What data is involved: Customer input data (product, quantity, delivery info, payment info), catalog/inventory data (item details, price, stock count), processed data (subtotal/total, updated stock), and saved order records.
+
+What instructions are being executed: Identify the requested product, verify stock availability, calculate the order total (price × quantity), validate/process payment, update inventory and order records, and build the confirmation output.
+
+What is the output: The response returned to the customer, such as an order confirmation message with order details and total amount.
+
+What information might need to be stored to remember the order: Customer details, delivery address, product ID/name, quantity, total amount, payment reference/status, order timestamp, and current order status.
+
+Final Reflection
+A computer has no direct understanding of physical objects, money, or human intent; it operates strictly on digital data representations (text encodings, numbers, and boolean states) by following explicit instructions.
+
+Breakfast: The system handles represented ingredients, quantities, and preparation rules rather than tasting food or feeling hunger.
+
+ATM: It evaluates represented card, PIN, balance, and cash-count values under strict rules rather than understanding cash or trust.
+
+Calculator: It applies arithmetic rules to numeric representations and checks edge cases (such as division by zero) without grasping mathematical meaning intuitively.
+
+Customer Data: Distinct representations for name, age, balance, and active status keep text, integers, decimals, and true/false states separate so values are not misread.
+
+Online Store: The system translates a purchase request into structured data, runs instructions to check stock and calculate totals, stores order records, and outputs confirmation.
